@@ -1,9 +1,4 @@
 # 🔐 Gerador de Senhas Seguras em Python
 
-Um gerador simples de senhas seguras, feito em Python, ideal para iniciantes.
+Um gerador simples de senhas seguras, feito em Python
 
-## 🚀 Como usar
-
-1. Execute o arquivo `generator.py`:
-   ```bash
-   python generator.py
